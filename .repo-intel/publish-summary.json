@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/bbq20kbd_hw",
+    "generatedAt":  "2026-06-01T06:16:43.3784941Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  527678,
+    "maps":  [
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "92fab7f4bf7c7a1552015d544ce958155a5b1877",
+                     "path":  ".repo-intel/branches/remote-origin/main__92fab7f4bf7c/repo-map-full.json",
+                     "bytes":  524170
+                 }
+             ]
+}
